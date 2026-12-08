@@ -13,13 +13,46 @@ class RedBus{
 		else{
 		System.out.println("bus is full");
 		}
-		
-	
 	}
 	
 	static void getBookseat(){
-		for(int i = 0; i<36;i++){
-			System.out.println(seats[i]);
+		for(int i = 0; i<count;i++){
+			int seat = i+1;
+			System.out.println( "seat no is " + seat + "------------"+seats[i]);
 	}
 	}
+	
+	
+	
+	
+	/*static void update( String oldName ,String newName){
+	/*	if("CHETHAN"==oldName){
+			seats[count]=newName;
+			System.out.println("seat is reserved to="+newName);
+			count++;
+			
+		}
+		else{
+		System.out.println("seat is full");
+		}
+		
+		
+		
+	}*/
+	
+	static void updateName(int seatNo  , String newName ){
+		System.out.println("-------------updateing name-------------------");
+		if(seatNo != 0  && seatNo <= 36){
+			int index = seatNo - 1;
+		    seats[index] = newName;
+		}
+		System.out.println("-------------updateing done -------------------");
+		
+		
+		
+		
+	}
+	
+	
+	
 }

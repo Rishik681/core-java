@@ -14,10 +14,21 @@ static void bookSeat(String name){
 	
 	}
 	static void getbookSeat(){
-		for(int i = 0;i<60;i++){
+		for(int i = 0;i<count;i++){
+			int seat =i+1;
 			System.out.println(seat[i]);
 		}
 	}
+	
+	static void updateName(int seatNo ,String newName){
+		System.out.println("************* updating name **************");
+		if(seatNo !=0 && seatNo <=60){
+			int index = seatNo-0;
+			seat[index]=newName;
+		}
+		System.out.println("**************** name as been updated ***************");
+	}
+	
 
 
 
