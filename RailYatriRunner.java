@@ -9,6 +9,9 @@ RailYatri.bookSeat("suius");
 RailYatri.bookSeat("guyu");
 RailYatri.bookSeat("hguy");
 
+
+
+RailYatri.deleteSeat(2);
 RailYatri.getbookSeats();
 }
 

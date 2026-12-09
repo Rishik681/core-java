@@ -14,7 +14,21 @@ static void bookSeat(String name){
 }
 static void getbookSeats(){
 	for(int i = 0;i<45;i++){
-	System.out.println(seats[i]);
+		int b =i+1;
+	System.out.println(" "  + b + " " + seats[i]);
 }	
 }
+
+static void deleteSeat(int seatNo){
+	if(seatNo != 0 && seatNo<count && seatNo<45 && seats[seatNo -1] != null){
+		seats[seatNo -1] = null;
+	 System.out.println("saets are been deleted");
+	}else{
+		System.out.println("invalid option");
+	
 }
+
+
+}
+}
+

@@ -5,7 +5,7 @@ class RedBus{
 	
 	
 	static void bookseat(String name){
-		if(count <36){
+		if(count <36){ 
 			seats[count] = name;
 			count++;
 			System.out.println("ur seat is booked with name :"+ name);
@@ -16,7 +16,8 @@ class RedBus{
 	}
 	
 	static void getBookseat(){
-		for(int i = 0; i<count;i++){
+		System.out.println("-------------------ALL SEATS-----------------");
+		for(int i = 0; i<36;i++){
 			int seat = i+1;
 			System.out.println( "seat no is " + seat + "------------"+seats[i]);
 	}
@@ -48,6 +49,22 @@ class RedBus{
 		}
 		System.out.println("-------------updateing done -------------------");
 		
+		
+		
+		
+	}
+	
+	
+	static void deleteSeat(int seatNo){ //3   -1 1000 36 34
+		
+		if(seatNo != 0 && seatNo <= 36 && seatNo < count && seats[seatNo-1] != null){
+			seats[seatNo-1] = null;
+			System.out.println("seat has been deleted");
+		}else{
+			
+			System.out.println("seat not found");
+		}
+		 //3-1=2
 		
 		
 		
