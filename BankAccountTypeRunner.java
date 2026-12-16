@@ -4,6 +4,6 @@ class BankAccountTypeRunner {
         BankAccountType.bankAccountInfo("Rishi", 'S');
         BankAccountType.bankAccountInfo(54250.75, 4.5f, true);
         BankAccountType.bankAccountInfo("Kar00012",  5714, 2, true);
-        BankAccountType.bankAccountInfo(10452, "KAR", 1000.00, 'A', false);
+        BankAccountType.bankAccountInfo(10453, "KAR", 1000.00, 'A', false);
     }
 }
