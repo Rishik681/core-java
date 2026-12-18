@@ -23,6 +23,8 @@ zodu ---
 
 
 Gym.gymCart();
+//Zudo.zoduCghat()
+//karate.karetchat()
 //Gym.preWorkOut();
 
 
@@ -32,3 +34,14 @@ Gym.gymCart();
 
 
 }
+
+/*task PhysicalActivityChat -- gym karate zudo 
+find some 3 diffrent domins insied each domine give 3 class examples in each
+ example call one method from another method over all 6methods 
+ 
+ 
+ rishi and mohammed  --
+ task --- 10 class with all 4 types of static method 
+ */
+ 
+ 
